@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open When You Miss Me</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
+    <div class="floating-text-layer" id="floatingTextLayer" aria-hidden="true"></div>
+    <div class="cursor-layer" id="cursorLayer" aria-hidden="true"></div>
+
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" title="Toggle soft music">
+      <span class="music-icon" aria-hidden="true">♪</span>
+      <span class="music-label">Music</span>
+    </button>
+
+    <main class="love-stage">
+      <section class="hero-scene" id="heroScene" aria-labelledby="mainTitle">
+        <div class="headline-wrap">
+          <p class="tiny-kicker">a tiny love letter</p>
+          <h1 id="mainTitle">Open when you miss me 💌</h1>
+          <p class="type-note" id="typeNote" aria-live="polite"></p>
+        </div>
+
+        <div class="envelope-wrap" id="envelopeWrap" data-progress="0">
+          <button class="envelope-button" id="envelopeButton" type="button" aria-describedby="progressText">
+            <span class="envelope-shadow" aria-hidden="true"></span>
+            <span class="burst-ring" aria-hidden="true"></span>
+
+            <span class="envelope" aria-hidden="true">
+              <span class="paper-grain"></span>
+              <span class="flap flap-back"></span>
+              <span class="letter-peek"></span>
+              <span class="flap flap-left"></span>
+              <span class="flap flap-right"></span>
+              <span class="flap flap-bottom"></span>
+              <span class="flap flap-top"></span>
+
+              <span class="tear tear-one"></span>
+              <span class="tear tear-two"></span>
+              <span class="tear tear-three"></span>
+              <span class="center-rip"></span>
+              <span class="corner-peel"></span>
+
+              <span class="crack-layer" id="crackLayer">
+                <span class="crack crack-a"></span>
+                <span class="crack crack-b"></span>
+                <span class="crack crack-c"></span>
+                <span class="crack crack-d"></span>
+                <span class="crack crack-e"></span>
+              </span>
+
+              <span class="wax-seal">
+                <span class="seal-glow"></span>
+                <span class="seal-heart">♥</span>
+                <span class="seal-crack seal-crack-one"></span>
+                <span class="seal-crack seal-crack-two"></span>
+                <span class="seal-crack seal-crack-three"></span>
+                <span class="seal-piece seal-piece-left"></span>
+                <span class="seal-piece seal-piece-right"></span>
+              </span>
+            </span>
+          </button>
+
+          <div class="progress-panel glass">
+            <p id="progressText">Click the envelope 10 times, softly but bravely.</p>
+            <div class="progress-dots" id="progressDots" aria-label="Envelope opening progress">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-scene" id="galleryScene" aria-hidden="true">
+        <div class="gallery-heading">
+          <p class="tiny-kicker">memories unlocked</p>
+          <h2>Every little piece of you is my favorite.</h2>
+        </div>
+
+        <div class="gallery-shell glass">
+          <button class="gallery-nav" id="prevPhoto" type="button" aria-label="Previous photo">‹</button>
+
+          <div class="polaroid-stage" id="polaroidStage" aria-live="polite">
+            <article class="polaroid active" data-index="0">
+              <span class="sticker sticker-heart">♡</span>
+              <span class="sticker sticker-star">✦</span>
+              <div class="photo-frame" data-file="image1.jpg">
+                <img src="image1.jpg" alt="Beautiful memory" />
+              </div>
+              <h3>Beautiful ❤️</h3>
+            </article>
+
+            <article class="polaroid" data-index="1">
+              <span class="sticker sticker-heart">♡</span>
+              <span class="sticker sticker-star">✧</span>
+              <div class="photo-frame" data-file="image2.jpg">
+                <img src="image2.jpg" alt="Cute memory" />
+              </div>
+              <h3>Cute 🥺</h3>
+            </article>
+
+            <article class="polaroid" data-index="2">
+              <span class="sticker sticker-heart">♡</span>
+              <span class="sticker sticker-star">✦</span>
+              <div class="photo-frame" data-file="image3.jpg">
+                <img src="image3.jpg" alt="Hot memory" />
+              </div>
+              <h3>Hot 😍</h3>
+            </article>
+
+            <article class="polaroid" data-index="3">
+              <span class="sticker sticker-heart">♡</span>
+              <span class="sticker sticker-star">✧</span>
+              <div class="photo-frame" data-file="image4.jpg">
+                <img src="image4.jpg" alt="Funny memory" />
+              </div>
+              <h3>Funny 😂</h3>
+            </article>
+
+            <article class="polaroid" data-index="4">
+              <span class="sticker sticker-heart">♡</span>
+              <span class="sticker sticker-star">✦</span>
+              <div class="photo-frame" data-file="image5.jpg">
+                <img src="image5.jpg" alt="Favorite forever memory" />
+              </div>
+              <h3>My Favorite Forever 💖</h3>
+            </article>
+          </div>
+
+          <button class="gallery-nav" id="nextPhoto" type="button" aria-label="Next photo">›</button>
+        </div>
+
+        <div class="photo-dots" id="photoDots" aria-label="Photo gallery progress">
+          <button type="button" aria-label="Show Beautiful photo" class="active"></button>
+          <button type="button" aria-label="Show Cute photo"></button>
+          <button type="button" aria-label="Show Hot photo"></button>
+          <button type="button" aria-label="Show Funny photo"></button>
+          <button type="button" aria-label="Show Favorite Forever photo"></button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
